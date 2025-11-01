@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="8" failures="0" errors="0" time="1.625">
+  <testsuite name="calcularCalificacionFinal" errors="0" failures="0" skipped="0" timestamp="2025-11-01T00:45:51" time="1.524" tests="8">
+    <testcase classname="calcularCalificacionFinal Aprobado (ejemplo del doc): 8.3" name="calcularCalificacionFinal Aprobado (ejemplo del doc): 8.3" time="0.002">
+    </testcase>
+    <testcase classname="calcularCalificacionFinal Reprobado por asistencia &lt; 80% ⇒ 5.0" name="calcularCalificacionFinal Reprobado por asistencia &lt; 80% ⇒ 5.0" time="0.001">
+    </testcase>
+    <testcase classname="calcularCalificacionFinal Reprobado por examen final &lt; 6.0 ⇒ 5.0" name="calcularCalificacionFinal Reprobado por examen final &lt; 6.0 ⇒ 5.0" time="0">
+    </testcase>
+    <testcase classname="calcularCalificacionFinal Reprobado por cálculo ponderado &lt; 7.0 ⇒ 6.4" name="calcularCalificacionFinal Reprobado por cálculo ponderado &lt; 7.0 ⇒ 6.4" time="0">
+    </testcase>
+    <testcase classname="calcularCalificacionFinal Error por ponderación inválida (suma ≠ 1.0) ⇒ -1.0" name="calcularCalificacionFinal Error por ponderación inválida (suma ≠ 1.0) ⇒ -1.0" time="0">
+    </testcase>
+    <testcase classname="calcularCalificacionFinal Error por valor fuera de rango (tareas &gt; 10) ⇒ -1.0" name="calcularCalificacionFinal Error por valor fuera de rango (tareas &gt; 10) ⇒ -1.0" time="0.001">
+    </testcase>
+    <testcase classname="calcularCalificacionFinal Frontera: asistencia = 80% (aprueba reglas) ⇒ 10.0" name="calcularCalificacionFinal Frontera: asistencia = 80% (aprueba reglas) ⇒ 10.0" time="0.001">
+    </testcase>
+    <testcase classname="calcularCalificacionFinal Ponderaciones 0.1+0.2+0.7" name="calcularCalificacionFinal Ponderaciones 0.1+0.2+0.7" time="0.001">
+    </testcase>
+  </testsuite>
+</testsuites>
